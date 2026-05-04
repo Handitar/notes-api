@@ -1,5 +1,6 @@
-package com.example.notes.note;
+package com.example.notes.note.controller;
 
+import com.example.notes.note.service.NoteService;
 import com.example.notes.note.dto.NoteCreateRequest;
 import com.example.notes.note.dto.NoteResponse;
 import com.example.notes.note.dto.NoteUpdateRequest;

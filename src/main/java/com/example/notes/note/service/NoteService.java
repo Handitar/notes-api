@@ -1,9 +1,11 @@
-package com.example.notes.note;
+package com.example.notes.note.service;
 
 import com.example.notes.error.NotFoundException;
+import com.example.notes.note.repository.NoteRepository;
 import com.example.notes.note.dto.NoteCreateRequest;
 import com.example.notes.note.dto.NoteResponse;
 import com.example.notes.note.dto.NoteUpdateRequest;
+import com.example.notes.note.model.Note;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Transactional;
 
