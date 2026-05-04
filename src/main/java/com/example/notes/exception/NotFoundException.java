@@ -1,4 +1,4 @@
-package com.example.notes.error;
+package com.example.notes.exception;
 
 public class NotFoundException extends RuntimeException {
     public NotFoundException(String message) {

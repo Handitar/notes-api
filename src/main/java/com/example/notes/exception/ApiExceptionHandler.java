@@ -1,4 +1,4 @@
-package com.example.notes.error;
+package com.example.notes.exception;
 
 import jakarta.servlet.http.HttpServletRequest;
 import org.springframework.http.HttpStatus;

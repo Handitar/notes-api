@@ -1,4 +1,4 @@
-package com.example.notes.error;
+package com.example.notes.exception;
 
 import java.time.Instant;
 import java.util.Map;

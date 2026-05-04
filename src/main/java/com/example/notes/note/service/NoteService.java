@@ -1,6 +1,6 @@
 package com.example.notes.note.service;
 
-import com.example.notes.error.NotFoundException;
+import com.example.notes.exception.NotFoundException;
 import com.example.notes.note.repository.NoteRepository;
 import com.example.notes.note.dto.NoteCreateRequest;
 import com.example.notes.note.dto.NoteResponse;
